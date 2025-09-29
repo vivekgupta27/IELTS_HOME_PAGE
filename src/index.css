@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root { height: 100%; }
+body { @apply antialiased text-slate-800 bg-white; }
+
+.container-responsive { @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8; }
+
+.btn-primary { @apply inline-flex items-center justify-center rounded-lg bg-brand-600 px-5 py-3 text-white font-medium shadow-sm hover:bg-brand-700 transition; }
+.btn-ghost { @apply inline-flex items-center justify-center rounded-lg px-4 py-2 text-brand-700 hover:bg-brand-50; }
